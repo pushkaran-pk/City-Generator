@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CityGenerator.Api/CityGenerator.Api.csproj" />
+    <Project Path="src/CityGenerator.Osm/CityGenerator.Osm.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CityGenerator.Tests/CityGenerator.Tests.csproj" />
+  </Folder>
+</Solution>
